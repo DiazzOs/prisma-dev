@@ -1,0 +1,1182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prisma Dev | Sites e sistemas em Caxias – MA</title>
+<meta name="description" content="Landing pages, sites institucionais e sistemas web para negócios de Caxias e região">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F13}
+a{color:#ECEDF1;text-decoration:none;transition:color .15s ease-out,background-color .15s ease-out,border-color .15s ease-out}
+a:hover{color:#FFFFFF}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #ECEDF1;outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+@media (max-width: 720px){.hero-scene{top:auto !important;bottom:0;height:540px !important}.hero-content{padding-bottom:260px}}
+.tm-viewport{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.tm-track{display:flex;width:max-content;animation:tm-left 22s linear infinite}
+.tm-track.tm-right{animation-name:tm-right}
+.tm-group{display:flex;gap:12px;padding-right:12px}
+@keyframes tm-left{from{transform:translateX(0)}to{transform:translateX(-25%)}}
+@keyframes tm-right{from{transform:translateX(-25%)}to{transform:translateX(0)}}
+.tm-paused .tm-track{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){.tm-track{animation-duration:48s !important}}
+.acc-track{position:relative;height:2312px}
+.acc-stage{position:sticky;top:0;height:680px;overflow:hidden}
+.acc-card{position:absolute;left:0;top:0;padding:0;border:0;margin:0;overflow:hidden;will-change:transform;cursor:pointer;display:flex;align-items:center;justify-content:center;font:12px 'Geist Mono',monospace;box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 34px -10px rgba(0,0,0,.38)}
+.acc-card:focus-visible{outline:2px solid #111216;outline-offset:3px}
+.acc-cap{position:absolute;left:52%;top:48%;right:72px;transform:translateY(-50%);pointer-events:none;z-index:1000}
+.acc-num{margin:0 0 16px;font:13px 'Geist Mono',monospace;color:#6B6E78}
+.acc-title{margin:0;font-size:clamp(32px,4.2vw,60px);line-height:1.02;letter-spacing:-.03em;font-weight:500;color:#111216;text-wrap:balance}
+.acc-meta{margin:16px 0 0;font-size:16px;line-height:24px;color:#4A4D57;max-width:32rem}
+.acc-tags{margin:12px 0 0;font:12px 'Geist Mono',monospace;color:#6B6E78}
+.acc-cap[data-narrow]{left:0 !important;right:0;top:auto !important;bottom:0;transform:none;padding:72px 20px 24px;min-height:34%;box-sizing:border-box;background:linear-gradient(to top,#F6F6F7 calc(100% - 72px),rgba(246,246,247,0))}
+.acc-cap[data-narrow] .acc-title{font-size:28px}
+.acc-cap.acc-anim>*{animation:acc-in .6s cubic-bezier(.33,1,.68,1) both}
+.acc-cap.acc-anim>:nth-child(2){animation-delay:.05s}.acc-cap.acc-anim>:nth-child(3){animation-delay:.1s}.acc-cap.acc-anim>:nth-child(4){animation-delay:.15s}
+@keyframes acc-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.acc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion: reduce){.acc-cap.acc-anim>*{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+<style>.acc-stage{height:min(100svh,760px);top:calc((100svh - min(100svh,760px)) / 2)}.acc-track{height:calc(min(100svh,760px) * 3.4)}</style>
+<style>
+.wave-bg{position:absolute;left:0;right:0;bottom:0;height:360px;overflow:hidden;pointer-events:none}
+.wave-layer{position:absolute;left:0;bottom:0;width:200%;height:100%;animation:wave 28s linear infinite}
+.wave-layer.wave-back{animation-duration:44s;animation-direction:reverse}
+.wave-layer svg{display:block;width:100%;height:100%}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.wave-layer{animation:none}}
+.ct-form label{min-width:0}.ct-form input,.ct-form select,.ct-form textarea{width:100%;min-width:0;box-sizing:border-box}
+@media (max-width: 480px){.ct-form{padding:20px !important}}
+.ct-form ::placeholder{color:#6B6E78}.ct-form option{background:#16181D;color:#ECEDF1}.ct-form select{color-scheme:dark}
+.foot-links a{color:#A3A6B0}.foot-links a:hover{color:#FFFFFF}
+</style>
+</head>
+<body>
+<div style="width: 100%; background: #0E0F13; color: #ECEDF1; font-family: Geist, system-ui, sans-serif">
+
+<!-- HERO -->
+<section id="inicio" style="position: relative; overflow: hidden; min-height: max(900px, 62.5vw); background: #0E0F13">
+<svg class="hero-scene" role="img" aria-label="Um feixe de luz branca atravessa um prisma de vidro e se abre nas cores do espectro" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<defs>
+<filter id="hsoftedge" x="-5%" y="-10%" width="110%" height="120%"><feGaussianBlur stdDeviation="2.5"></feGaussianBlur></filter>
+<filter id="hhalo" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="28"></feGaussianBlur></filter>
+<filter id="hbeamglow" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="7"></feGaussianBlur></filter>
+<filter id="hfloor" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="9"></feGaussianBlur></filter>
+<linearGradient id="hdim" x1="797" y1="0" x2="1900" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0E0F13" stop-opacity="0"></stop><stop offset="0.35" stop-color="#0E0F13" stop-opacity="0.05"></stop><stop offset="1" stop-color="#0E0F13" stop-opacity="0.6"></stop></linearGradient>
+<linearGradient id="hinner" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF3434"></stop><stop offset="0.17" stop-color="#FF8A14"></stop><stop offset="0.33" stop-color="#FFE228"></stop><stop offset="0.5" stop-color="#46F06E"></stop><stop offset="0.66" stop-color="#1ECDFF"></stop><stop offset="0.83" stop-color="#3C6EFF"></stop><stop offset="1" stop-color="#8C46FF"></stop></linearGradient>
+<linearGradient id="hglass" x1="720" y1="540" x2="720" y2="860" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2B2E38" stop-opacity="0.95"></stop><stop offset="0.55" stop-color="#1A1C22" stop-opacity="0.92"></stop><stop offset="1" stop-color="#101116" stop-opacity="0.95"></stop></linearGradient>
+<linearGradient id="hsheen" x1="560" y1="0" x2="890" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.07"></stop><stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"></stop></linearGradient>
+<linearGradient id="hedge" x1="720" y1="540" x2="720" y2="860" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.45"></stop></linearGradient>
+<radialGradient id="hspot"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"></stop><stop offset="0.18" stop-color="#FFF6E0" stop-opacity="0.25"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="hwash"><stop offset="0" stop-color="#FDE68A" stop-opacity="0.14"></stop><stop offset="0.55" stop-color="#A78BFA" stop-opacity="0.06"></stop><stop offset="1" stop-color="#0E0F13" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="hmg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset="0.91" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#000000"></stop></linearGradient>
+<mask id="hmask" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="900"><rect class="hero-mask-rect" x="-1203" y="0" width="2000" height="900" fill="url(#hmg)"></rect></mask>
+</defs>
+<g transform="translate(0 -40)">
+<ellipse cx="720" cy="866" rx="240" ry="9" fill="#000000" fill-opacity="0.55" filter="url(#hfloor)"></ellipse>
+<g class="hero-beam">
+<line x1="-400" y1="842" x2="635" y2="700" stroke="#FFF8EC" stroke-opacity="0.35" stroke-width="16" stroke-linecap="round" filter="url(#hbeamglow)"></line>
+<line x1="-400" y1="842" x2="635" y2="700" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="7" stroke-linecap="round"></line>
+<line x1="-400" y1="842" x2="635" y2="700" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"></line>
+</g>
+<g class="hero-glow" style="pointer-events: none">
+<ellipse class="hero-glow-wash" cx="1180" cy="760" rx="520" ry="230" fill="url(#hwash)"></ellipse>
+</g>
+<g class="hero-halo" filter="url(#hhalo)" style="will-change: opacity"><polygon points="797,684 1900,500 1900,764.5" fill="#FF7A45" fill-opacity="0.22"></polygon><polygon points="797,684 1900,764.5 1900,1029" fill="#6A5CFF" fill-opacity="0.22"></polygon></g>
+<g class="hero-rays" mask="url(#hmask)">
+<g><polygon points="797,684 1900,540.0 1900,989.0" fill="#B92D29"></polygon><polygon points="797,684 1900,549.4 1900,989.0" fill="#BC3526"></polygon><polygon points="797,684 1900,558.7 1900,989.0" fill="#BE3D24"></polygon><polygon points="797,684 1900,568.1 1900,989.0" fill="#C34621"></polygon><polygon points="797,684 1900,577.4 1900,989.0" fill="#C54F1E"></polygon><polygon points="797,684 1900,586.8 1900,989.0" fill="#C8581B"></polygon><polygon points="797,684 1900,596.1 1900,989.0" fill="#CA6219"></polygon><polygon points="797,684 1900,605.5 1900,989.0" fill="#CF6C16"></polygon><polygon points="797,684 1900,614.8 1900,989.0" fill="#D17615"></polygon><polygon points="797,684 1900,624.2 1900,989.0" fill="#D48016"></polygon><polygon points="797,684 1900,633.5 1900,989.0" fill="#D88D19"></polygon><polygon points="797,684 1900,642.9 1900,989.0" fill="#DB981C"></polygon><polygon points="797,684 1900,652.2 1900,989.0" fill="#E0A61D"></polygon><polygon points="797,684 1900,661.6 1900,989.0" fill="#E2B120"></polygon><polygon points="797,684 1900,671.0 1900,989.0" fill="#E4BD23"></polygon><polygon points="797,684 1900,680.3 1900,989.0" fill="#E9CB25"></polygon><polygon points="797,684 1900,689.7 1900,989.0" fill="#DED22C"></polygon><polygon points="797,684 1900,699.0 1900,989.0" fill="#CDD834"></polygon><polygon points="797,684 1900,708.4 1900,989.0" fill="#BADC3D"></polygon><polygon points="797,684 1900,717.7 1900,989.0" fill="#A7E145"></polygon><polygon points="797,684 1900,727.1 1900,989.0" fill="#92E64F"></polygon><polygon points="797,684 1900,736.4 1900,989.0" fill="#7FEC59"></polygon><polygon points="797,684 1900,745.8 1900,989.0" fill="#67EB60"></polygon><polygon points="797,684 1900,755.1 1900,989.0" fill="#4FE867"></polygon><polygon points="797,684 1900,764.5 1900,989.0" fill="#41E573"></polygon><polygon points="797,684 1900,773.9 1900,989.0" fill="#3BDC83"></polygon><polygon points="797,684 1900,783.2 1900,989.0" fill="#36D693"></polygon><polygon points="797,684 1900,792.6 1900,989.0" fill="#31CDA2"></polygon><polygon points="797,684 1900,801.9 1900,989.0" fill="#2CC7B1"></polygon><polygon points="797,684 1900,811.3 1900,989.0" fill="#26BFBF"></polygon><polygon points="797,684 1900,820.6 1900,989.0" fill="#21B9CD"></polygon><polygon points="797,684 1900,830.0 1900,989.0" fill="#1DB3DB"></polygon><polygon points="797,684 1900,839.3 1900,989.0" fill="#1EA6D9"></polygon><polygon points="797,684 1900,848.7 1900,989.0" fill="#219BD7"></polygon><polygon points="797,684 1900,858.0 1900,989.0" fill="#238ED2"></polygon><polygon points="797,684 1900,867.4 1900,989.0" fill="#2684D0"></polygon><polygon points="797,684 1900,876.7 1900,989.0" fill="#2979CD"></polygon><polygon points="797,684 1900,886.1 1900,989.0" fill="#2A6DC9"></polygon><polygon points="797,684 1900,895.5 1900,989.0" fill="#2D63C6"></polygon><polygon points="797,684 1900,904.8 1900,989.0" fill="#3059C4"></polygon><polygon points="797,684 1900,914.2 1900,989.0" fill="#3453C2"></polygon><polygon points="797,684 1900,923.5 1900,989.0" fill="#3B4EBD"></polygon><polygon points="797,684 1900,932.9 1900,989.0" fill="#4149BB"></polygon><polygon points="797,684 1900,942.2 1900,989.0" fill="#4745B8"></polygon><polygon points="797,684 1900,951.6 1900,989.0" fill="#4D41B6"></polygon><polygon points="797,684 1900,960.9 1900,989.0" fill="#533DB3"></polygon><polygon points="797,684 1900,970.3 1900,989.0" fill="#5839B1"></polygon><polygon points="797,684 1900,979.6 1900,989.0" fill="#5D34AC"></polygon></g>
+<polygon points="797,684 1900,510.0 1900,1019.0" fill="url(#hdim)"></polygon>
+</g>
+<g class="hero-glow" style="pointer-events: none">
+<circle class="hero-glow-exit" cx="797" cy="684" r="160" fill="url(#hspot)"></circle>
+<circle class="hero-glow-entry" cx="635" cy="700" r="90" fill="url(#hspot)"></circle>
+</g>
+<polygon points="550,860 720,540 890,860" fill="url(#hglass)"></polygon>
+<polygon class="hero-inner-fan" points="635,700 790,668 804,698" fill="url(#hinner)" fill-opacity="0.32" filter="url(#hsoftedge)"></polygon>
+<line class="hero-inner" x1="635" y1="700" x2="797" y2="684" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"></line>
+<polygon points="550,860 720,540 890,860" fill="url(#hsheen)"></polygon>
+<line x1="566" y1="850" x2="719" y2="562" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"></line>
+<line x1="575" y1="850" x2="865" y2="850" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"></line>
+<polygon points="550,860 720,540 890,860" fill="none" stroke="url(#hedge)" stroke-width="2.25" stroke-linejoin="round"></polygon>
+<circle cx="720" cy="543" r="3" fill="#FFFFFF" fill-opacity="0.8" filter="url(#hsoftedge)"></circle>
+</g>
+</svg>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 24px 32px 0; box-sizing: border-box">
+<nav style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 8px 0">
+<a href="#inicio" style="display: flex; align-items: center; gap: 10px">
+<svg aria-hidden="true" width="24" height="20" viewBox="0 0 24 20"><polygon points="2,18 12,2 22,18" fill="none" stroke="#ECEDF1" stroke-width="2" stroke-linejoin="round"></polygon></svg>
+<span style="font-size: 18px; font-weight: 600">Prisma <span style="color: #A3A6B0; font-weight: 500">Dev</span></span>
+</a>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px">
+<a href="#servicos" style="color: #A3A6B0">Serviços</a>
+<a href="#projetos" style="color: #A3A6B0">Projetos</a>
+<a href="#contato" style="color: #A3A6B0">Contato</a>
+<a href="#contato" style="height: 36px; display: flex; align-items: center; padding: 0 16px; border-radius: 8px; background: #16181D; border: 1px solid rgba(236,238,243,0.10); font-weight: 500">Orçamento grátis</a>
+</div>
+</nav>
+<div class="hero-content" style="max-width: 860px; margin: 0 auto; padding-top: 56px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<h1 style="margin: 0; font-size: clamp(40px, 5.2vw, 64px); line-height: 1.04; font-weight: 500; letter-spacing: -0.03em; text-wrap: balance">Sites e sistemas para os negócios</h1>
+<p style="margin: 0; font-size: 19px; line-height: 30px; color: #A3A6B0; max-width: 36rem">Landing pages, sites institucionais e sistemas web, feitos do rascunho à publicação por uma equipe qualificada.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-top: 8px">
+<a href="#projetos" style="height: 48px; display: flex; align-items: center; padding: 0 20px; border-radius: 10px; background: #ECEDF1; color: #0E0F13; font-size: 16px; font-weight: 500">Ver projetos</a>
+<a href="#contato" style="height: 48px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 0 20px; border-radius: 10px; background: #16181D; border: 1px solid rgba(236,238,243,0.10); font-size: 16px; font-weight: 500">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"></path></svg>
+Falar no WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- NÚMEROS -->
+<section id="numeros" style="background: #F6F6F7; color: #111216">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; background: #FFFFFF; border: 1px solid rgba(17,18,22,0.08); border-radius: 16px; overflow: hidden">
+
+<div style="flex: 1 1 220px; padding: 28px; display: flex; flex-direction: column; gap: 8px; box-shadow: -1px 0 0 rgba(17,18,22,0.08)">
+<p class="num" style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 32px; line-height: 1; font-weight: 500">[10+]</p>
+<p style="margin: 0; padding-top: 8px; font-size: 15px; font-weight: 500">Projetos entregues</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #4A4D57">Sites, landing pages e sistemas no ar</p>
+</div>
+
+<div style="flex: 1 1 220px; padding: 28px; display: flex; flex-direction: column; gap: 8px; box-shadow: -1px 0 0 rgba(17,18,22,0.08)">
+<p class="num" style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 32px; line-height: 1; font-weight: 500">[8+]</p>
+<p style="margin: 0; padding-top: 8px; font-size: 15px; font-weight: 500">Clientes atendidos</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #4A4D57">Negócios de Caxias e região</p>
+</div>
+
+<div style="flex: 1 1 220px; padding: 28px; display: flex; flex-direction: column; gap: 8px; box-shadow: -1px 0 0 rgba(17,18,22,0.08)">
+<p class="num" style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 32px; line-height: 1; font-weight: 500">3</p>
+<p style="margin: 0; padding-top: 8px; font-size: 15px; font-weight: 500">Desenvolvedores</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #4A4D57">A mesma equipe do início ao fim do projeto</p>
+</div>
+
+<div style="flex: 1 1 220px; padding: 28px; display: flex; flex-direction: column; gap: 8px; box-shadow: -1px 0 0 rgba(17,18,22,0.08)">
+<p class="num" style="margin: 0; font-family: 'Geist Mono', monospace; font-size: 32px; line-height: 1; font-weight: 500">[24h]</p>
+<p style="margin: 0; padding-top: 8px; font-size: 15px; font-weight: 500">Tempo de resposta</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #4A4D57">Orçamento pelo WhatsApp</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" style="background: #FFFFFF; color: #111216">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-family: 'Geist Mono', monospace; font-size: 13px; color: #6B6E78">
+<span aria-hidden="true" style="display: flex; width: 24px; height: 2px"><span style="flex: 1; background: #F87171"></span><span style="flex: 1; background: #FB923C"></span><span style="flex: 1; background: #FACC15"></span><span style="flex: 1; background: #4ADE80"></span><span style="flex: 1; background: #60A5FA"></span><span style="flex: 1; background: #A78BFA"></span></span>Serviços</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance">Do primeiro rascunho ao site no ar</h2>
+<p style="margin: 0; font-size: 16px; line-height: 26px; color: #4A4D57; max-width: 26rem">Cuidamos do design, do código e da publicação. Você acompanha cada etapa pelo WhatsApp.</p>
+<a href="#contato" style="align-self: flex-start; margin-top: 8px; height: 44px; display: flex; align-items: center; padding: 0 20px; border-radius: 10px; background: #111216; color: #FFFFFF; font-size: 15px; font-weight: 500">Pedir um orçamento</a>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column">
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; padding: 28px 0; border-top: 1px solid rgba(17,18,22,0.08)">
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 500">Landing page</h3>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #4A4D57">Uma página única, focada em vender o seu produto ou serviço</p>
+</div>
+<ul style="flex: 1 1 260px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 22px">
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Design para celular e computador</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Botão direto para o WhatsApp</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Formulário de contato</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Publicação no ar com domínio</span>
+</li>
+
+</ul>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; padding: 28px 0; border-top: 1px solid rgba(17,18,22,0.08)">
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 500">Site institucional</h3>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #4A4D57">A presença completa da sua empresa na internet</p>
+</div>
+<ul style="flex: 1 1 260px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 22px">
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Páginas de início, sobre, serviços e contato</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Galeria de fotos e produtos</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Instagram e Google Maps integrados</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Pronto para aparecer no Google</span>
+</li>
+
+</ul>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; padding: 28px 0; border-top: 1px solid rgba(17,18,22,0.08)">
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 500">Sistema web</h3>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #4A4D57">Uma ferramenta sob medida para organizar o seu negócio</p>
+</div>
+<ul style="flex: 1 1 260px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 22px">
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Painel administrativo com login</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Cadastros, controle e relatórios</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Funciona no celular e no PC</span>
+</li>
+
+<li style="display: flex; gap: 10px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6E78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>
+<span>Suporte depois da entrega</span>
+</li>
+
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TECNOLOGIAS -->
+<section id="tecnologias" style="background: #0E0F13; color: #ECEDF1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 136px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-family: 'Geist Mono', monospace; font-size: 13px; color: #8A8D97">
+<span aria-hidden="true" style="display: flex; width: 24px; height: 2px"><span style="flex: 1; background: #F87171"></span><span style="flex: 1; background: #FB923C"></span><span style="flex: 1; background: #FACC15"></span><span style="flex: 1; background: #4ADE80"></span><span style="flex: 1; background: #60A5FA"></span><span style="flex: 1; background: #A78BFA"></span></span>Tecnologias</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance">Ferramentas que usamos no dia a dia</h2>
+</div>
+<div id="tm-root" class="" style="position: relative; display: flex; flex-direction: column; gap: 12px">
+
+<div class="tm-viewport">
+<div class="tm-track" style="animation-duration: 22s">
+
+<div class="tm-group" aria-hidden="false">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+HTML5
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 9h18M9 21V9"></path></svg>
+CSS3
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg>
+JavaScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"></path></svg>
+TypeScript
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 4 0 1 0 18 0a9 4 0 1 0-18 0M12 3a4 9 0 1 0 0 18a4 9 0 1 0 0-18M12 12h.01"></path></svg>
+React
+</span>
+
+</div>
+
+</div>
+</div>
+
+<div class="tm-viewport">
+<div class="tm-track tm-right" style="animation-duration: 23.3s">
+
+<div class="tm-group" aria-hidden="false">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM6 14h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM8 6.5h.01M8 17.5h.01"></path></svg>
+Node.js
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+Express
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"></path></svg>
+PHP
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"></path></svg>
+Git e GitHub
+</span>
+
+</div>
+
+</div>
+</div>
+
+<div class="tm-viewport">
+<div class="tm-track" style="animation-duration: 20.7s">
+
+<div class="tm-group" aria-hidden="false">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+</div>
+
+<div class="tm-group" aria-hidden="true">
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+MySQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"></path></svg>
+PostgreSQL
+</span>
+
+<span style="height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; background: #16181D; border: 1px solid rgba(236,238,243,0.08); border-radius: 10px; padding: 0 16px 0 12px; font-size: 15px; font-weight: 500; white-space: nowrap">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"></path></svg>
+MongoDB
+</span>
+
+</div>
+
+</div>
+</div>
+
+<button type="button" id="tm-toggle" aria-label="Pausar animação das ferramentas" aria-pressed="false" style="position: absolute; right: 0; bottom: -56px; width: 36px; height: 36px; border-radius: 8px; background: #16181D; border: 1px solid rgba(236,238,243,0.10); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"></path></svg>
+</button>
+</div>
+</div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos" style="background: #F6F6F7; color: #111216; padding-bottom: 48px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 8px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-family: 'Geist Mono', monospace; font-size: 13px; color: #6B6E78">
+<span aria-hidden="true" style="display: flex; width: 24px; height: 2px"><span style="flex: 1; background: #F87171"></span><span style="flex: 1; background: #FB923C"></span><span style="flex: 1; background: #FACC15"></span><span style="flex: 1; background: #4ADE80"></span><span style="flex: 1; background: #60A5FA"></span><span style="flex: 1; background: #A78BFA"></span></span>Projetos</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance">Trabalhos que já estão no ar</h2>
+</div>
+</div>
+<div class="acc-track" data-items="[{&quot;title&quot;:&quot;Landing page e painel administrativo&quot;,&quot;meta&quot;:&quot;Site da loja de compra, venda e troca de veículos, com painel para a equipe publicar carros e marcar como vendido&quot;,&quot;tags&quot;:&quot;Node.js · Express · MongoDB&quot;,&quot;bg&quot;:&quot;#BB0B0B&quot;,&quot;fg&quot;:&quot;#FFFFFF&quot;},{&quot;title&quot;:&quot;Landing page&quot;,&quot;meta&quot;:&quot;Página da barbearia com serviços, fotos e agendamento direto pelo WhatsApp&quot;,&quot;tags&quot;:&quot;HTML · CSS · JavaScript&quot;,&quot;bg&quot;:&quot;#15162A&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;Landing page institucional&quot;,&quot;meta&quot;:&quot;Página que conta a história do café, mostra o ambiente e a localização no Caxias Shopping&quot;,&quot;tags&quot;:&quot;HTML · CSS · JavaScript&quot;,&quot;bg&quot;:&quot;#F3ECE4&quot;,&quot;fg&quot;:&quot;#5A3A22&quot;},{&quot;title&quot;:&quot;Sistema web e app Android&quot;,&quot;meta&quot;:&quot;Sistema de gestão de empréstimos com login, controle de juros e multas e lembretes automáticos pelo WhatsApp&quot;,&quot;tags&quot;:&quot;React · Node.js · MySQL&quot;,&quot;bg&quot;:&quot;#14532D&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;App web para celular&quot;,&quot;meta&quot;:&quot;App que organiza a planilha diária de cobrança e funciona direto no celular, mesmo sem instalar&quot;,&quot;tags&quot;:&quot;JavaScript · PWA&quot;,&quot;bg&quot;:&quot;#1E3A8A&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;}]" role="region" aria-roledescription="carousel" aria-label="Projetos da Prisma Dev">
+<div class="acc-stage">
+
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Landing page e painel administrativo, 1 de 5" style="background: #BB0B0B; color: #FFFFFF; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Landing page, 2 de 5" style="background: #15162A; color: #ECEDF1; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Landing page institucional, 3 de 5" style="background: #F3ECE4; color: #5A3A22; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Sistema web e app Android, 4 de 5" style="background: #14532D; color: #ECEDF1; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="App web para celular, 5 de 5" style="background: #1E3A8A; color: #ECEDF1; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Landing page e painel administrativo, 1 de 5" style="background: #BB0B0B; color: #FFFFFF; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Landing page, 2 de 5" style="background: #15162A; color: #ECEDF1; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Landing page institucional, 3 de 5" style="background: #F3ECE4; color: #5A3A22; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Sistema web e app Android, 4 de 5" style="background: #14532D; color: #ECEDF1; border-radius: 10px">[print do site]</button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="App web para celular, 5 de 5" style="background: #1E3A8A; color: #ECEDF1; border-radius: 10px">[print do site]</button>
+
+<div class="acc-cap">
+<p class="acc-num">01 / 05</p>
+<h3 class="acc-title">Landing page e painel administrativo</h3>
+<p class="acc-meta">Site da loja de compra, venda e troca de veículos, com painel para a equipe publicar carros e marcar como vendido</p>
+<p class="acc-tags">Node.js · Express · MongoDB</p>
+</div>
+<p class="acc-sr" aria-live="polite"></p>
+</div>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" style="position: relative; overflow: hidden; background: linear-gradient(to bottom, #0E0F13, #13141A); color: #ECEDF1">
+<div class="wave-bg" aria-hidden="true">
+<div class="wave-layer wave-back"><svg viewBox="0 0 1800 500" preserveAspectRatio="none"><path d="M0 260C150 180 300 180 450 260S750 340 900 260S1200 180 1350 260S1650 340 1800 260V500H0Z" fill="#A78BFA" fill-opacity="0.06"></path></svg></div>
+<div class="wave-layer"><svg viewBox="0 0 1800 500" preserveAspectRatio="none"><path d="M0 320C150 260 300 380 450 320S750 260 900 320S1200 380 1350 320S1650 260 1800 320V500H0Z" fill="#ECEDF1" fill-opacity="0.04"></path></svg></div>
+</div>
+<div style="position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-family: 'Geist Mono', monospace; font-size: 13px; color: #8A8D97">
+<span aria-hidden="true" style="display: flex; width: 24px; height: 2px"><span style="flex: 1; background: #F87171"></span><span style="flex: 1; background: #FB923C"></span><span style="flex: 1; background: #FACC15"></span><span style="flex: 1; background: #4ADE80"></span><span style="flex: 1; background: #60A5FA"></span><span style="flex: 1; background: #A78BFA"></span></span>Contato</p>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance">Conte sua ideia e receba um orçamento sem compromisso</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 16px; font-size: 15px">
+<a href="#contato" style="display: flex; align-items: center; gap: 12px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #16181D; border: 1px solid rgba(236,238,243,0.08); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"></path></svg></span>
+<span class="num">[(99) 9 0000-0000]</span>
+</a>
+<a href="#contato" style="display: flex; align-items: center; gap: 12px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #16181D; border: 1px solid rgba(236,238,243,0.08); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.5"></circle></svg></span>
+<span>[@prismadev]</span>
+</a>
+<a href="#contato" style="display: flex; align-items: center; gap: 12px">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #16181D; border: 1px solid rgba(236,238,243,0.08); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></span>
+<span>[contato@prismadev.com.br]</span>
+</a>
+<p style="margin: 0; display: flex; align-items: center; gap: 12px; color: #A3A6B0">
+<span style="width: 40px; height: 40px; border-radius: 10px; background: #16181D; border: 1px solid rgba(236,238,243,0.08); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3A6B0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+<span>Caxias – MA</span>
+</p>
+</div>
+</div>
+
+<form class="ct-form" style="flex: 1 1 420px; min-width: 0; background: #0E0F13; color: #ECEDF1; border: 1px solid rgba(236,238,243,0.10); border-radius: 16px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Seu nome
+<input type="text" placeholder="Nome" style="font: inherit; font-weight: 400; font-size: 15px; height: 44px; box-sizing: border-box; padding: 0 12px; border: 1px solid rgba(236,238,243,0.10); border-radius: 8px; color: #ECEDF1; background: #16181D">
+</label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">WhatsApp
+<input type="tel" placeholder="(99) 9 0000-0000" style="font: inherit; font-weight: 400; font-size: 15px; height: 44px; box-sizing: border-box; padding: 0 12px; border: 1px solid rgba(236,238,243,0.10); border-radius: 8px; color: #ECEDF1; background: #16181D">
+</label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">O que você precisa
+<select style="font: inherit; font-weight: 400; font-size: 15px; height: 44px; box-sizing: border-box; padding: 0 12px; border: 1px solid rgba(236,238,243,0.10); border-radius: 8px; color: #ECEDF1; background: #16181D">
+<option>Landing page</option>
+<option>Site institucional</option>
+<option>Sistema web</option>
+<option>Ainda não sei</option>
+</select>
+</label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Sua ideia
+<textarea rows="4" placeholder="Conte um pouco do seu negócio e do que imagina" style="font: inherit; font-weight: 400; font-size: 15px; padding: 12px; border: 1px solid rgba(236,238,243,0.10); border-radius: 8px; color: #ECEDF1; background: #16181D; resize: vertical"></textarea>
+</label>
+<button type="button" style="font: inherit; height: 48px; font-size: 16px; font-weight: 500; background: #ECEDF1; color: #0E0F13; border: none; border-radius: 10px; padding: 0 20px; cursor: pointer">Enviar mensagem</button>
+<p style="margin: 0; font-size: 13px; color: #8A8D97; text-align: center">Respondemos pelo WhatsApp</p>
+</form>
+</div>
+<div style="position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 0 32px 40px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; padding-top: 28px; border-top: 1px solid rgba(236,238,243,0.08); font-size: 14px">
+<a href="#inicio" style="display: flex; align-items: center; gap: 10px">
+<svg aria-hidden="true" width="20" height="17" viewBox="0 0 24 20"><polygon points="2,18 12,2 22,18" fill="none" stroke="#ECEDF1" stroke-width="2" stroke-linejoin="round"></polygon></svg>
+<span style="font-size: 16px; font-weight: 600">Prisma <span style="color: #A3A6B0; font-weight: 500">Dev</span></span>
+</a>
+<nav class="foot-links" aria-label="Rodapé" style="display: flex; flex-wrap: wrap; gap: 24px">
+<a href="#inicio">Início</a>
+<a href="#servicos">Serviços</a>
+<a href="#projetos">Projetos</a>
+<a href="#contato">Contato</a>
+</nav>
+<p style="margin: 0; color: #8A8D97">© 2026 Prisma Dev. Todos os direitos reservados.</p>
+</div>
+</div>
+</section>
+
+
+
+</div>
+<script>
+(function(){
+  var root=document.getElementById('tm-root'), btn=document.getElementById('tm-toggle');
+  if(!root||!btn) return;
+  var path=btn.querySelector('path');
+  btn.addEventListener('click',function(){
+    var paused=root.classList.toggle('tm-paused');
+    btn.setAttribute('aria-pressed',paused);
+    btn.setAttribute('aria-label',paused?'Retomar animação das ferramentas':'Pausar animação das ferramentas');
+    path.setAttribute('d',paused?'M7 4l13 8-13 8z':'M8 5v14M16 5v14');
+  });
+})();
+</script>
+<script>
+function initArc(doc, win) {
+const track = doc.querySelector('.acc-track');
+if (!track) return null;
+const stage = track.querySelector('.acc-stage');
+const cards = Array.from(track.querySelectorAll('.acc-card'));
+const cap = track.querySelector('.acc-cap');
+const live = track.querySelector('.acc-sr');
+let data = [];
+try { data = JSON.parse(track.getAttribute('data-items') || '[]'); } catch (e) { data = []; }
+const count = data.length, n = cards.length, steps = Math.max(0, count - 1), STEP = 14;
+if (!count || !n) return null;
+const reduced = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+let g = null, pos = 0, target = 0, index = -1, raf = 0, last = 0, snapT = 0;
+const scroller = (() => {
+let el = track.parentElement;
+while (el && el !== doc.body && el !== doc.documentElement) {
+const oy = win.getComputedStyle(el).overflowY;
+if ((oy === 'auto' || oy === 'scroll') && el.scrollHeight > el.clientHeight) return el;
+el = el.parentElement;
+}
+return win;
+})();
+const span = () => Math.max(0, track.offsetHeight - stage.offsetHeight);
+const geometry = () => {
+const w = stage.clientWidth, h = stage.clientHeight;
+const narrow = w < 0.9 * h || w < 640;
+if (narrow) {
+const cardW = Math.min(0.6 * w, 300), cardH = cardW / 1.65, R = 1.5 * w;
+const st = Math.asin(Math.min(1, (cardH * 1.15) / R)) * 180 / Math.PI;
+g = { cardW, cardH, radius: R, hubX: 0.5 * w - R, hubY: 0.34 * h, step: st };
+} else {
+const u = Math.min(h, w / 0.47), cardW = 0.3 * u;
+g = { cardW, cardH: cardW / 1.65, radius: 0.71 * u, hubX: 0.284 * u - 0.71 * u, hubY: 0.475 * h, step: STEP };
+}
+cards.forEach((c) => { c.style.width = g.cardW + 'px'; c.style.height = g.cardH + 'px'; });
+if (narrow) { cap.setAttribute('data-narrow', ''); cap.style.top = ''; cap.style.left = ''; }
+else { cap.removeAttribute('data-narrow'); cap.style.top = g.hubY + 'px'; cap.style.left = (g.hubX + g.radius + g.cardW / 2 + Math.max(24, 0.06 * h)) + 'px'; }
+};
+const offsetOf = (i, p) => { const d = (((i - p) % n) + n) % n; return d >= n / 2 ? d - n : d; };
+const setCaption = () => {
+const it = data[index];
+cap.querySelector('.acc-num').textContent = String(index + 1).padStart(2, '0') + ' / ' + String(count).padStart(2, '0');
+cap.querySelector('.acc-title').textContent = it.title;
+cap.querySelector('.acc-meta').textContent = it.meta;
+cap.querySelector('.acc-tags').textContent = it.tags;
+if (live) live.textContent = 'Projeto ' + (index + 1) + ' de ' + count + ': ' + it.title;
+if (!reduced) { cap.classList.remove('acc-anim'); void cap.offsetWidth; cap.classList.add('acc-anim'); }
+};
+const draw = () => {
+for (let i = 0; i < n; i++) {
+const d = offsetOf(i, pos), deg = -d * g.step, a = deg * Math.PI / 180;
+const x = g.hubX + g.radius * Math.cos(a), y = g.hubY + g.radius * Math.sin(a);
+cards[i].style.transform = 'translate3d(' + (x - g.cardW / 2).toFixed(2) + 'px,' + (y - g.cardH / 2).toFixed(2) + 'px,0) rotate(' + deg.toFixed(3) + 'deg)';
+cards[i].style.zIndex = String(Math.round((n - d) * 10));
+}
+const now = ((Math.round(pos) % count) + count) % count;
+if (now !== index) { const first = index < 0; index = now; if (!first) setCaption(); }
+};
+const progress = () => { const s = span(); return s > 0 ? Math.min(1, Math.max(0, -track.getBoundingClientRect().top / s)) : 0; };
+const tick = (t) => {
+const dt = last ? t - last : 16; last = t;
+const next = reduced ? target : pos + (target - pos) * (1 - Math.exp(-dt / 110));
+pos = Math.abs(target - next) < 1e-4 ? target : next;
+draw();
+if (pos !== target) raf = win.requestAnimationFrame(tick); else { raf = 0; last = 0; }
+};
+const kick = () => { if (!raf) raf = win.requestAnimationFrame(tick); };
+const scrollTo = (k, smooth) => {
+const s = span(), top = track.getBoundingClientRect().top, want = -(steps ? k / steps : 0) * s;
+const delta = top - want;
+if (Math.abs(delta) > 2) scroller.scrollBy({ top: delta, behavior: smooth ? 'smooth' : 'auto' });
+};
+const snap = () => {
+const s = span(), top = track.getBoundingClientRect().top;
+if (top > 0 || top < -s) return;
+scrollTo(Math.round(progress() * steps), true);
+};
+const onScroll = () => { target = progress() * steps; kick(); clearTimeout(snapT); if (!reduced) snapT = setTimeout(snap, 160); };
+const clicks = cards.map((c, i) => { const f = () => scrollTo(i % count, !reduced); c.addEventListener('click', f); return f; });
+const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => { geometry(); draw(); }) : null;
+if (ro) ro.observe(stage);
+doc.addEventListener('scroll', onScroll, true);
+win.addEventListener('scroll', onScroll, { passive: true });
+geometry(); target = pos = progress() * steps; draw();
+return () => {
+if (raf) win.cancelAnimationFrame(raf);
+clearTimeout(snapT);
+if (ro) ro.disconnect();
+doc.removeEventListener('scroll', onScroll, true);
+win.removeEventListener('scroll', onScroll);
+cards.forEach((c, i) => c.removeEventListener('click', clicks[i]));
+};
+}
+
+function initHero(doc, win) {
+const hero = doc.getElementById('inicio');
+if (!hero) return null;
+const beams = Array.from(hero.querySelectorAll('.hero-beam line'));
+const inner = hero.querySelector('.hero-inner');
+const rays = hero.querySelector('.hero-rays');
+const mrect = hero.querySelector('.hero-mask-rect');
+if (!beams.length || !inner || !rays) return null;
+const gHalo = hero.querySelector('.hero-halo');
+const gInnerFan = hero.querySelector('.hero-inner-fan');
+const gExit = hero.querySelector('.hero-glow-exit'), gEntry = hero.querySelector('.hero-glow-entry'), gWash = hero.querySelector('.hero-glow-wash');
+const op = (el, v) => { if (el) el.style.opacity = Math.min(1, Math.max(0, v)).toFixed(3); };
+const reduced = !!(win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches);
+const len = (l) => Math.hypot(l.x2.baseVal.value - l.x1.baseVal.value, l.y2.baseVal.value - l.y1.baseVal.value);
+const prep = (l) => { const L = len(l); l.style.strokeDasharray = L + ' ' + L; l.dataset.len = String(L); };
+beams.forEach(prep); prep(inner);
+const clamp = (v) => Math.min(1, Math.max(0, v));
+const smooth = (t) => t * t * t * (t * (t * 6 - 15) + 10);
+const dash = (l, f) => { l.style.strokeDashoffset = (Number(l.dataset.len) * (1 - f)).toFixed(2); };
+const paint = (L) => {
+const b = smooth(clamp(L / 0.5)), m = smooth(clamp((L - 0.42) / 0.14)), r = smooth(clamp((L - 0.5) / 0.5));
+beams.forEach((l) => dash(l, b));
+dash(inner, m);
+if (mrect) mrect.setAttribute('transform', 'translate(' + (r * 1300).toFixed(1) + ' 0)');
+rays.style.opacity = clamp(r * 4).toFixed(3);
+op(gInnerFan, m);
+op(gEntry, b * (0.4 + 0.6 * m));
+op(gExit, m * (0.5 + 0.5 * r));
+op(gWash, r * r);
+op(gHalo, r * r);
+};
+const scrollLight = () => 1 - clamp(-hero.getBoundingClientRect().top / (hero.offsetHeight * 0.65));
+const INTRO = reduced ? 1000 : 2400;
+let start = 0, last = 0, cur = 0, raf = 0;
+const target = (t) => Math.min(start ? clamp((t - start) / INTRO) : 0, scrollLight());
+const frame = (t) => {
+if (!start) start = t;
+const dt = last ? Math.min(64, t - last) : 16; last = t;
+const goal = target(t);
+cur += (goal - cur) * (1 - Math.exp(-dt / 140));
+if (Math.abs(goal - cur) < 0.0005) cur = goal;
+paint(cur);
+const introDone = t - start >= INTRO;
+if (cur !== goal || !introDone) raf = win.requestAnimationFrame(frame); else { raf = 0; last = 0; }
+};
+const onScroll = () => { if (!raf) raf = win.requestAnimationFrame(frame); };
+paint(0);
+raf = win.requestAnimationFrame(frame);
+doc.addEventListener('scroll', onScroll, true);
+win.addEventListener('scroll', onScroll, { passive: true });
+return () => {
+if (raf) win.cancelAnimationFrame(raf);
+doc.removeEventListener('scroll', onScroll, true);
+win.removeEventListener('scroll', onScroll);
+};
+}
+
+initArc(document, window);
+initHero(document, window);
+</script>
+</body>
+</html>
