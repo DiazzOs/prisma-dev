@@ -53,35 +53,26 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .ct-form ::placeholder{color:#6B6E78}.ct-form option{background:#16181D;color:#ECEDF1}.ct-form select{color-scheme:dark}
 .foot-links a{color:#A3A6B0}.foot-links a:hover{color:#FFFFFF}
 .hd{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;padding:4px 0}
-.hd-logo{justify-self:start}.hd-actions{justify-self:end}.hd-burger{justify-self:end;grid-column:3}
-@media (max-width: 767px){.hd{grid-template-columns:1fr auto}.hd-burger{grid-column:2}}
-.hd-logo{display:flex;align-items:center;gap:10px;color:#ECEDF1}
+.hd-logo{justify-self:start}.hd-actions{justify-self:end}
+.hd-logo{display:flex;align-items:center;gap:10px;color:#ECEDF1;white-space:nowrap}
 .hd-links{display:flex;align-items:center;gap:2px}
 .hd-links a{color:#A3A6B0;font-size:14px;padding:6px 12px;border-radius:8px}
 .hd-links a:hover{color:#FFFFFF;background:rgba(236,238,243,0.06)}
 .hd-actions{display:flex;align-items:center;gap:8px}
 .hd-ghost{font-size:14px;font-weight:500;color:#ECEDF1;height:36px;display:flex;align-items:center;padding:0 12px;border-radius:8px}
 .hd-ghost:hover{background:rgba(236,238,243,0.06)}
-.hd-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:36px;padding:0 20px;border-radius:999px;background:#ECEDF1;color:#0E0F13 !important;font-size:14px;font-weight:500}
+.hd-cta{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:36px;padding:0 20px;border-radius:999px;background:#ECEDF1;color:#0E0F13 !important;font-size:14px;font-weight:500}
 .hd-cta:hover{background:#FFFFFF}
-.hd-burger{display:none;place-items:center;width:40px;height:40px;border-radius:999px;border:1px solid rgba(236,238,243,0.14);background:transparent;color:#ECEDF1;cursor:pointer;padding:0}
-.hd-burger:hover{background:rgba(236,238,243,0.06)}
-@media (max-width: 767px){.hd-desk{display:none !important}.hd-burger{display:grid}}
-.hd-overlay{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,0.6);opacity:0;transition:opacity .3s ease-out}
-.hd-overlay.is-open{opacity:1}
-.hd-sheet{font-family:Geist,system-ui,sans-serif;color:#ECEDF1;position:fixed;top:0;right:0;bottom:0;z-index:51;width:288px;max-width:85vw;box-sizing:border-box;padding:20px 24px 24px;background:#16181D;border-left:1px solid rgba(236,238,243,0.08);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s cubic-bezier(.32,.72,0,1)}
-.hd-sheet.is-open{transform:none}
-.hd-sheet[hidden],.hd-overlay[hidden]{display:none}
-.hd-sheet-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
-.hd-x{display:grid;place-items:center;width:36px;height:36px;border-radius:8px;border:0;background:transparent;color:#A3A6B0;cursor:pointer}
-.hd-x:hover{color:#FFFFFF;background:rgba(236,238,243,0.06)}
-.hd-sheet-links{display:flex;flex-direction:column;gap:4px}
-.hd-sheet-links a{font-size:15px;font-weight:500;color:#ECEDF1;padding:10px 12px;border-radius:8px}
-.hd-sheet-links a:hover{background:rgba(236,238,243,0.06)}
-.hd-sheet-actions{margin-top:auto;display:flex;flex-direction:column;gap:8px;padding-top:24px;border-top:1px solid rgba(236,238,243,0.08)}
-.hd-outline{display:flex;align-items:center;justify-content:center;height:44px;border-radius:8px;border:1px solid rgba(236,238,243,0.14);color:#ECEDF1;font-size:15px;font-weight:500}
-.hd-cta-full{height:44px;font-size:15px}
-@media (prefers-reduced-motion: reduce){.hd-sheet,.hd-overlay{transition:none}}
+@media (max-width: 767px){
+.hd{grid-template-columns:1fr auto;grid-template-areas:"logo actions" "links links";row-gap:12px}
+.hd-logo{grid-area:logo}.hd-actions{grid-area:actions}
+.hd-links{grid-area:links;justify-content:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-top:12px;border-top:1px solid rgba(236,238,243,0.08)}
+.hd-links::-webkit-scrollbar{display:none}
+.hd-links a{font-size:13.5px;padding:6px 6px;white-space:nowrap}
+.hd-ghost{display:none}
+#inicio > div{padding-left:20px !important;padding-right:20px !important}
+.hd-cta{height:34px;padding:0 14px;font-size:13.5px}
+}
 </style>
 </head>
 <body>
@@ -140,19 +131,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <svg aria-hidden="true" width="24" height="20" viewBox="0 0 24 20"><polygon points="2,18 12,2 22,18" fill="none" stroke="#ECEDF1" stroke-width="2" stroke-linejoin="round"></polygon></svg>
 <span style="font-size: 18px; font-weight: 600; letter-spacing: -0.01em">Prisma <span style="color: #A3A6B0; font-weight: 500">Dev</span></span>
 </a>
-<nav class="hd-links hd-desk" aria-label="Principal">
+<nav class="hd-links" aria-label="Principal">
 <a href="#servicos">Serviços</a>
 <a href="#tecnologias">Tecnologias</a>
 <a href="#projetos">Projetos</a>
 <a href="#contato">Contato</a>
 </nav>
-<div class="hd-actions hd-desk">
+<div class="hd-actions">
 <a href="#contato" class="hd-ghost">Falar no WhatsApp</a>
 <a href="#contato" class="hd-cta">Orçamento grátis <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
-<button type="button" class="hd-burger" id="hd-open" aria-label="Abrir menu" aria-expanded="false" aria-controls="hd-sheet">
-<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
-</button>
 </header>
 <div class="hero-content" style="max-width: 860px; margin: 0 auto; padding-top: 56px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
 <h1 style="margin: 0; font-size: clamp(40px, 5.2vw, 64px); line-height: 1.04; font-weight: 500; letter-spacing: -0.03em; text-wrap: balance">Sites e sistemas para os negócios</h1>
@@ -1048,29 +1036,6 @@ MongoDB
 
 </div>
 
-<!-- MENU CELULAR -->
-<div class="hd-overlay" id="hd-overlay" hidden></div>
-<aside class="hd-sheet" id="hd-sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
-<div class="hd-sheet-top">
-<a href="#inicio" class="hd-logo" data-close>
-<svg aria-hidden="true" width="24" height="20" viewBox="0 0 24 20"><polygon points="2,18 12,2 22,18" fill="none" stroke="#ECEDF1" stroke-width="2" stroke-linejoin="round"></polygon></svg>
-<span style="font-size: 18px; font-weight: 600; letter-spacing: -0.01em">Prisma <span style="color: #A3A6B0; font-weight: 500">Dev</span></span>
-</a>
-<button type="button" class="hd-x" id="hd-close" aria-label="Fechar menu">
-<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
-</button>
-</div>
-<nav class="hd-sheet-links" aria-label="Menu do celular">
-<a href="#servicos" data-close>Serviços</a>
-<a href="#tecnologias" data-close>Tecnologias</a>
-<a href="#projetos" data-close>Projetos</a>
-<a href="#contato" data-close>Contato</a>
-</nav>
-<div class="hd-sheet-actions">
-<a href="#contato" class="hd-outline" data-close>Falar no WhatsApp</a>
-<a href="#contato" class="hd-cta hd-cta-full" data-close>Orçamento grátis <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</div>
-</aside>
 <script>
 (function(){
   var root=document.getElementById('tm-root'), btn=document.getElementById('tm-toggle');
@@ -1238,21 +1203,6 @@ win.removeEventListener('scroll', onScroll);
 
 initArc(document, window);
 initHero(document, window);
-</script>
-<script>
-(function(){
-  var sheet=document.getElementById('hd-sheet'), ov=document.getElementById('hd-overlay'), openBtn=document.getElementById('hd-open'), closeBtn=document.getElementById('hd-close');
-  if(!sheet||!ov||!openBtn) return;
-  var t=0;
-  function open(){ clearTimeout(t); sheet.hidden=false; ov.hidden=false; requestAnimationFrame(function(){ sheet.classList.add('is-open'); ov.classList.add('is-open'); }); openBtn.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; setTimeout(function(){ closeBtn.focus(); },50); }
-  function close(){ sheet.classList.remove('is-open'); ov.classList.remove('is-open'); openBtn.setAttribute('aria-expanded','false'); document.body.style.overflow=''; t=setTimeout(function(){ sheet.hidden=true; ov.hidden=true; },350); openBtn.focus({preventScroll:true}); }
-  openBtn.addEventListener('click',open);
-  closeBtn.addEventListener('click',close);
-  ov.addEventListener('click',close);
-  sheet.querySelectorAll('[data-close]').forEach(function(a){ a.addEventListener('click',close); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!sheet.hidden) close(); });
-  window.addEventListener('resize',function(){ if(window.innerWidth>=768&&!sheet.hidden) close(); });
-})();
 </script>
 </body>
 </html>
