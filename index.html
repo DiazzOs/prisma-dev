@@ -22,7 +22,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @keyframes tm-right{from{transform:translateX(-25%)}to{transform:translateX(0)}}
 .tm-paused .tm-track{animation-play-state:paused}
 @media (prefers-reduced-motion: reduce){.tm-track{animation-duration:48s !important}}
-.acc-track{position:relative;height:2720px}
+.acc-track{position:relative;height:4352px}
 .acc-stage{position:sticky;top:0;height:680px;overflow:hidden}
 .acc-card{position:absolute;left:0;top:0;padding:0;border:0;margin:0;overflow:hidden;will-change:transform;cursor:pointer;display:flex;align-items:center;justify-content:center;font:12px 'Geist Mono',monospace;box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 34px -10px rgba(0,0,0,.38)}
 .acc-card img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;user-select:none}
@@ -41,7 +41,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media (prefers-reduced-motion: reduce){.acc-cap.acc-anim>*{animation:none}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
-<style>.acc-stage{height:min(100svh,760px);top:calc((100svh - min(100svh,760px)) / 2)}.acc-track{height:calc(min(100svh,760px) * 4)}</style>
+<style>.acc-stage{height:min(100svh,760px);top:calc((100svh - min(100svh,760px)) / 2)}.acc-track{height:calc(min(100svh,760px) * 6.4)}</style>
 <style>
 .wave-bg{position:absolute;left:0;right:0;bottom:0;height:360px;overflow:hidden;pointer-events:none}
 .wave-layer{position:absolute;left:0;bottom:0;width:200%;height:100%;animation:wave 28s linear infinite}
@@ -927,35 +927,51 @@ MongoDB
 <h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; text-wrap: balance">Trabalhos que já estão no ar</h2>
 </div>
 </div>
-<div class="acc-track" data-items="[{&quot;title&quot;:&quot;Calme&quot;,&quot;meta&quot;:&quot;App de bem-estar com registro de humor e exercícios de respiração&quot;,&quot;tags&quot;:&quot;C# · PowerShell&quot;,&quot;bg&quot;:&quot;#0F1722&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;Chatbot Óptica Paris&quot;,&quot;meta&quot;:&quot;Chatbot de WhatsApp que atende os clientes e agenda exames de vista automaticamente&quot;,&quot;tags&quot;:&quot;TypeScript · JavaScript · Docker · n8n · NocoDB&quot;,&quot;bg&quot;:&quot;#14161E&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;CapiKart, jogo no Roblox&quot;,&quot;meta&quot;:&quot;Jogo de corrida com capivaras, itens, rampas e modo para 2 jogadores&quot;,&quot;tags&quot;:&quot;Lua&quot;,&quot;bg&quot;:&quot;#2E8BE6&quot;,&quot;fg&quot;:&quot;#FFFFFF&quot;},{&quot;title&quot;:&quot;Associação de Artesãos de Caxias&quot;,&quot;meta&quot;:&quot;Sistema de vendas e agendamentos, com landing page da associação&quot;,&quot;tags&quot;:&quot;Laravel · Node.js · React&quot;,&quot;bg&quot;:&quot;#1A130C&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;Pokémon Memorize&quot;,&quot;meta&quot;:&quot;Jogo da memória com Pokémon, feito para rodar direto no navegador&quot;,&quot;tags&quot;:&quot;HTML · CSS · JavaScript&quot;,&quot;bg&quot;:&quot;#F5C518&quot;,&quot;fg&quot;:&quot;#111216&quot;},{&quot;title&quot;:&quot;TH Cobrança&quot;,&quot;meta&quot;:&quot;Sistema de controle de clientes e cobranças, que lê a planilha do dia e organiza quem cobrar&quot;,&quot;tags&quot;:&quot;TypeScript · SQL · CSS · YAML · Java&quot;,&quot;bg&quot;:&quot;#1B1B1B&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;}]" role="region" aria-roledescription="carousel" aria-label="Projetos da Prisma Dev">
+<div class="acc-track" data-items="[{&quot;title&quot;:&quot;Calme&quot;,&quot;meta&quot;:&quot;App de bem-estar com registro de humor e exercícios de respiração&quot;,&quot;tags&quot;:&quot;C# · PowerShell&quot;,&quot;bg&quot;:&quot;#0F1722&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;Chatbot Óptica Paris&quot;,&quot;meta&quot;:&quot;Chatbot de WhatsApp que atende os clientes e agenda exames de vista automaticamente&quot;,&quot;tags&quot;:&quot;TypeScript · JavaScript · Docker · n8n · NocoDB&quot;,&quot;bg&quot;:&quot;#14161E&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;CapiKart, jogo no Roblox&quot;,&quot;meta&quot;:&quot;Jogo de corrida com capivaras, itens, rampas e modo para 2 jogadores&quot;,&quot;tags&quot;:&quot;Lua&quot;,&quot;bg&quot;:&quot;#2E8BE6&quot;,&quot;fg&quot;:&quot;#FFFFFF&quot;},{&quot;title&quot;:&quot;Associação de Artesãos de Caxias&quot;,&quot;meta&quot;:&quot;Sistema de vendas e agendamentos, com landing page da associação&quot;,&quot;tags&quot;:&quot;Laravel · Node.js · React&quot;,&quot;bg&quot;:&quot;#1A130C&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;Pokémon Memorize&quot;,&quot;meta&quot;:&quot;Jogo da memória com Pokémon, feito para rodar direto no navegador&quot;,&quot;tags&quot;:&quot;HTML · CSS · JavaScript&quot;,&quot;bg&quot;:&quot;#F5C518&quot;,&quot;fg&quot;:&quot;#111216&quot;},{&quot;title&quot;:&quot;TH Cobrança&quot;,&quot;meta&quot;:&quot;Sistema de controle de clientes e cobranças, que lê a planilha do dia e organiza quem cobrar&quot;,&quot;tags&quot;:&quot;TypeScript · SQL · CSS · YAML · Java&quot;,&quot;bg&quot;:&quot;#1B1B1B&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;ConfiaCred&quot;,&quot;meta&quot;:&quot;Sistema de empréstimos com parcelas diárias, link de pagamento para cada cliente e Pix que confirma sozinho&quot;,&quot;tags&quot;:&quot;Next.js · TypeScript · Supabase&quot;,&quot;bg&quot;:&quot;#0B3F44&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;Aferi&quot;,&quot;meta&quot;:&quot;Confere em lote o IBS/CBS das notas fiscais dos clientes de escritórios de contabilidade e aponta o que revisar&quot;,&quot;tags&quot;:&quot;Python · Django · PostgreSQL · Docker&quot;,&quot;bg&quot;:&quot;#12305A&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;},{&quot;title&quot;:&quot;Prospecção MEI&quot;,&quot;meta&quot;:&quot;App que encontra os MEIs ativos de uma cidade, com os dados abertos da Receita Federal, para oferecer crédito&quot;,&quot;tags&quot;:&quot;JavaScript · HTML · CSS · Python&quot;,&quot;bg&quot;:&quot;#0F766E&quot;,&quot;fg&quot;:&quot;#FFFFFF&quot;},{&quot;title&quot;:&quot;Prazio&quot;,&quot;meta&quot;:&quot;Sistema de escritório de advocacia que acompanha processos e pedidos no INSS, com lembrete de prazo no WhatsApp&quot;,&quot;tags&quot;:&quot;React · TypeScript · Node.js · PostgreSQL&quot;,&quot;bg&quot;:&quot;#1C2026&quot;,&quot;fg&quot;:&quot;#ECEDF1&quot;}]" role="region" aria-roledescription="carousel" aria-label="Projetos da Prisma Dev">
 <div class="acc-stage">
 
-<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Calme, 1 de 6" style="background: #0F1722; color: #ECEDF1; border-radius: 10px"><img src="img/calme.webp" alt="Tela do projeto Calme" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Calme, 1 de 10" style="background: #0F1722; color: #ECEDF1; border-radius: 10px"><img src="img/calme.webp" alt="Tela do projeto Calme" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Chatbot Óptica Paris, 2 de 6" style="background: #14161E; color: #ECEDF1; border-radius: 10px"><img src="img/otica-paris.webp" alt="Tela do projeto Chatbot Óptica Paris" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Chatbot Óptica Paris, 2 de 10" style="background: #14161E; color: #ECEDF1; border-radius: 10px"><img src="img/otica-paris.webp" alt="Tela do projeto Chatbot Óptica Paris" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="CapiKart, jogo no Roblox, 3 de 6" style="background: #2E8BE6; color: #FFFFFF; border-radius: 10px"><img src="img/capikart.webp" alt="Tela do projeto CapiKart, jogo no Roblox" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="CapiKart, jogo no Roblox, 3 de 10" style="background: #2E8BE6; color: #FFFFFF; border-radius: 10px"><img src="img/capikart.webp" alt="Tela do projeto CapiKart, jogo no Roblox" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Associação de Artesãos de Caxias, 4 de 6" style="background: #1A130C; color: #ECEDF1; border-radius: 10px"><img src="img/artesaos-caxias.webp" alt="Tela do projeto Associação de Artesãos de Caxias" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Associação de Artesãos de Caxias, 4 de 10" style="background: #1A130C; color: #ECEDF1; border-radius: 10px"><img src="img/artesaos-caxias.webp" alt="Tela do projeto Associação de Artesãos de Caxias" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Pokémon Memorize, 5 de 6" style="background: #F5C518; color: #111216; border-radius: 10px"><img src="img/pokemon-memorize.webp" alt="Tela do projeto Pokémon Memorize" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Pokémon Memorize, 5 de 10" style="background: #F5C518; color: #111216; border-radius: 10px"><img src="img/pokemon-memorize.webp" alt="Tela do projeto Pokémon Memorize" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="TH Cobrança, 6 de 6" style="background: #1B1B1B; color: #ECEDF1; border-radius: 10px"><img src="img/th-cobranca.webp" alt="Tela do projeto TH Cobrança" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="TH Cobrança, 6 de 10" style="background: #1B1B1B; color: #ECEDF1; border-radius: 10px"><img src="img/th-cobranca.webp" alt="Tela do projeto TH Cobrança" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Calme, 1 de 6" style="background: #0F1722; color: #ECEDF1; border-radius: 10px"><img src="img/calme.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="ConfiaCred, 7 de 10" style="background: #0B3F44; color: #ECEDF1; border-radius: 10px"><img src="img/confiacred.webp" alt="Tela do projeto ConfiaCred" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Chatbot Óptica Paris, 2 de 6" style="background: #14161E; color: #ECEDF1; border-radius: 10px"><img src="img/otica-paris.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Aferi, 8 de 10" style="background: #12305A; color: #ECEDF1; border-radius: 10px"><img src="img/aferi.webp" alt="Tela do projeto Aferi" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="CapiKart, jogo no Roblox, 3 de 6" style="background: #2E8BE6; color: #FFFFFF; border-radius: 10px"><img src="img/capikart.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Prospecção MEI, 9 de 10" style="background: #0F766E; color: #FFFFFF; border-radius: 10px"><img src="img/prospeccao-mei.webp" alt="Tela do projeto Prospecção MEI" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Associação de Artesãos de Caxias, 4 de 6" style="background: #1A130C; color: #ECEDF1; border-radius: 10px"><img src="img/artesaos-caxias.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="0" aria-roledescription="slide" aria-label="Prazio, 10 de 10" style="background: #1C2026; color: #ECEDF1; border-radius: 10px"><img src="img/prazio.webp" alt="Tela do projeto Prazio" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Pokémon Memorize, 5 de 6" style="background: #F5C518; color: #111216; border-radius: 10px"><img src="img/pokemon-memorize.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Calme, 1 de 10" style="background: #0F1722; color: #ECEDF1; border-radius: 10px"><img src="img/calme.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
 
-<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="TH Cobrança, 6 de 6" style="background: #1B1B1B; color: #ECEDF1; border-radius: 10px"><img src="img/th-cobranca.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Chatbot Óptica Paris, 2 de 10" style="background: #14161E; color: #ECEDF1; border-radius: 10px"><img src="img/otica-paris.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="CapiKart, jogo no Roblox, 3 de 10" style="background: #2E8BE6; color: #FFFFFF; border-radius: 10px"><img src="img/capikart.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Associação de Artesãos de Caxias, 4 de 10" style="background: #1A130C; color: #ECEDF1; border-radius: 10px"><img src="img/artesaos-caxias.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Pokémon Memorize, 5 de 10" style="background: #F5C518; color: #111216; border-radius: 10px"><img src="img/pokemon-memorize.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="TH Cobrança, 6 de 10" style="background: #1B1B1B; color: #ECEDF1; border-radius: 10px"><img src="img/th-cobranca.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="ConfiaCred, 7 de 10" style="background: #0B3F44; color: #ECEDF1; border-radius: 10px"><img src="img/confiacred.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Aferi, 8 de 10" style="background: #12305A; color: #ECEDF1; border-radius: 10px"><img src="img/aferi.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Prospecção MEI, 9 de 10" style="background: #0F766E; color: #FFFFFF; border-radius: 10px"><img src="img/prospeccao-mei.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
+
+<button type="button" class="acc-card" tabindex="-1" aria-roledescription="slide" aria-label="Prazio, 10 de 10" style="background: #1C2026; color: #ECEDF1; border-radius: 10px"><img src="img/prazio.webp" alt="" loading="lazy" decoding="async" draggable="false"></button>
 
 <div class="acc-cap">
-<p class="acc-num">01 / 06</p>
+<p class="acc-num">01 / 10</p>
 <h3 class="acc-title">Calme</h3>
 <p class="acc-meta">App de bem-estar com registro de humor e exercícios de respiração</p>
 <p class="acc-tags">C# · PowerShell</p>
